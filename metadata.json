@@ -1,0 +1,6 @@
+{
+  "name": "Kreeda-Prerana Scout",
+  "description": "Grassroots sports talent tracker for identifying 'Diamonds in the Rough' in rural schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
